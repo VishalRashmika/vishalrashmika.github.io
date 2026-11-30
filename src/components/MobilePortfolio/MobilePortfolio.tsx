@@ -323,6 +323,13 @@ const DEFAULT_BADGES = [
 
 const DEFAULT_CERTIFICATIONS = [
   {
+    name: "Certificate of Completion: UCL Launchpad, Cohort 1",
+    issuer: 'Universal College Lanka (UCL)',
+    issuerUrl: 'https://ucl.lk/',
+    date: '2026',
+    url: '/UCL-Launchpad.jpeg'
+  },
+  {
     name: 'NASA International Space Apps Challenge 2026',
     issuer: 'NASA Space Apps Challenge',
     issuerUrl: 'https://www.spaceappschallenge.org/',
