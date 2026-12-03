@@ -9,8 +9,8 @@ alternateNames:
 headline: "Software Engineer & Systems Developer"
 role: "Software Engineer & Systems Developer"
 location: "Colombo, Western Province, Sri Lanka"
-bio: "Vishal Rashmika (full name: Vishal Rashmika Perera, also known as Vishal Perera) is a Software Engineer and Systems Developer based in Colombo, Western Province, Sri Lanka. Specializing in systems programming, reverse engineering, and developer tooling, he serves as Co-Founder & Tech Lead at OlyraLabs, creator of developer tools including Office Suite for Obsidian (5,500+ downloads), Canvas++ (240+ downloads), and agyq, and Year 2 Dean's List honoree at Universal College Lanka (UCL) and the University of Central Lancashire."
-quote: "Software engineer and systems developer based in Sri Lanka, passionate about low-level programming, reverse engineering, and scalable systems."
+bio: "Hi, I'm Vishal Rashmika (Vishal Rashmika Perera) — a Software Engineering undergraduate and Systems Developer based in Colombo, Sri Lanka. I specialize in systems programming, reverse engineering, and developer tooling, and I serve as Co-Founder & Tech Lead at OlyraLabs. I've built developer tools including Office Suite for Obsidian (5,500+ downloads), Canvas++ (240+ downloads), and agyq, while pursuing my BSc (Hons) Software Engineering degree at Universal College Lanka (UCL) with the University of Central Lancashire, where I was named to the Year 2 Dean's List."
+quote: "I'm a Software Engineering undergraduate and systems developer based in Sri Lanka, passionate about low-level programming, reverse engineering, and scalable systems."
 resumePdf: "/VishalRashmika-CV.pdf"
 resumeName: "VishalRashmika-CV.pdf"
 blogUrl: "https://blog.vishalrashmika.com"
@@ -76,8 +76,8 @@ contacts:
     actionLabel: "Donate"
 ---
 
-# About Vishal Rashmika (Vishal Rashmika Perera)
+# About Me
 
-Vishal Rashmika (legal name: **Vishal Rashmika Perera**, also known as **Vishal Perera**) is a Software Engineer and Systems Developer based in Colombo, Western Province, Sri Lanka. Specializing in systems programming, reverse engineering, and high-performance developer tooling, he serves as Co-Founder & Tech Lead at OlyraLabs. He builds software systems used globally, including [Office Suite for Obsidian](https://github.com/VishalRashmika/office-suite) (5,500+ downloads), [Canvas++](https://github.com/VishalRashmika/canvas-plus-plus) (240+ downloads), [agyq](https://github.com/VishalRashmika/agyq) (Antigravity CLI prompt daemon in Go), and [LangDetect.Net](https://www.nuget.org/packages/LangDetect.Net).
+Hi, I'm Vishal Rashmika (**Vishal Rashmika Perera**) — a Software Engineering undergraduate and Systems Developer based in Colombo, Sri Lanka. Specializing in systems programming, reverse engineering, and high-performance developer tooling, I serve as Co-Founder & Tech Lead at OlyraLabs and build tools used around the world, including [Office Suite for Obsidian](https://github.com/VishalRashmika/office-suite) (5,500+ downloads), [Canvas++](https://github.com/VishalRashmika/canvas-plus-plus) (240+ downloads), [agyq](https://github.com/VishalRashmika/agyq) (Antigravity CLI prompt daemon in Go), and [LangDetect.Net](https://www.nuget.org/packages/LangDetect.Net).
 
-Currently pursuing a BSc (Hons) in Software Engineering from the [University of Central Lancashire](https://www.lancashire.ac.uk/) delivered at [Universal College Lanka (UCL)](https://ucl.lk/), he was named to the Year 2 Dean's List (Top 10 in class) and awarded an Academic Excellence Scholarship. An active Associate Member of [The Radio Society of Sri Lanka (RSSL)](https://rssl.lk) and digital transcription volunteer at the [Smithsonian Institution](https://transcription.si.edu), he is dedicated to low-level systems, disassembling x86-64 binaries, and building robust, elegant software.
+I'm currently pursuing my BSc (Hons) in Software Engineering from the [University of Central Lancashire](https://www.lancashire.ac.uk/) at [Universal College Lanka (UCL)](https://ucl.lk/), where I was named to the Year 2 Dean's List (Top 10 in class) and awarded an Academic Excellence Scholarship. I'm also an Associate Member of [The Radio Society of Sri Lanka (RSSL)](https://rssl.lk) and a digital transcription volunteer at the [Smithsonian Institution](https://transcription.si.edu), with a deep interest in low-level systems, disassembling x86-64 binaries, and building reliable software.

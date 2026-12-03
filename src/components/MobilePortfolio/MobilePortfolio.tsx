@@ -863,9 +863,9 @@ export const MobilePortfolio: React.FC<MobilePortfolioProps> = ({
         <div className="content text">
           <div id="features" className="heading-text"></div>
 
-          <h2 id="about">About Vishal Rashmika</h2>
+          <h2 id="about">About Me</h2>
           <p>
-            {profile?.bio || `Vishal Rashmika is a Software Engineer and Systems Developer based in Sri Lanka, specializing in systems programming, reverse engineering, cybersecurity, and scalable web architecture.`}
+            {profile?.bio || `Hi, I'm Vishal Rashmika (Vishal Rashmika Perera) — a Software Engineering undergraduate and Systems Developer based in Colombo, Sri Lanka. I specialize in systems programming, reverse engineering, and developer tooling, and I serve as Co-Founder & Tech Lead at OlyraLabs.`}
           </p>
           <blockquote>
             <p>
@@ -1386,7 +1386,7 @@ export const MobilePortfolio: React.FC<MobilePortfolioProps> = ({
           </p>
           <hr />
 
-          <h2 id="contact-me">Contact Vishal Rashmika</h2>
+          <h2 id="contact-me">Contact Me</h2>
           <p>
             Get in touch for collaborations, inquiries, or security disclosures across verified communication channels.
           </p>
